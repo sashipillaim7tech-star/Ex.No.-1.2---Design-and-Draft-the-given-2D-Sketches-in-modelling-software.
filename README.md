@@ -10,33 +10,36 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
- 
- 
- ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+1. Open Autodesk Fusion 360 and create a new design. From the Design workspace, choose Create Sketch, then select the XY plane (Top plane). Set the view to Top so the sketch is easy to construct and dimension. 
+
+2. The sketch origin should be the centre of the large central opening. Draw horizontal and vertical construction lines through the origin, or use the existing sketch axes. Keep the vertical axis as the mirror line for the symmetric outer profile. 
+
+3. Use Create > Circle > Center Diameter Circle and place the first circle at the origin. Enter the central hole diameter shown in the drawing. Add concentric circles for the central ring and its outer boundary using the labelled radii (including the R32 and R40 callouts where they correspond to the drawing). Apply concentric constraints so the circles remain centred together. 
+
+4. Create one circle for each of the six outer holes. Use the horizontal and vertical construction axes to align the left and right holes, and place the upper and lower pairs symmetrically. Apply the shown spacing dimensions (such as the 50 mm horizontal offsets and 60 mm vertical offsets) and the appropriate radius callouts. Use Sketch Dimension to enter exact values rather than estimating by eye.
+
+
+5. Use the Arc tools (for example, 3-Point Arc or Tangent Arc) and lines to connect the lobes around the six holes. Follow the reference’s rounded shoulders and inward curves between the top, side, and bottom lobes. Apply tangent constraints where arcs meet, and use equal-radius constraints for matching rounded ends where appropriate. Avoid leaving small gaps or overlapping segments.
+
+
+6. Build the center opennings within the central ring, draw the radial slot or spoke openings shown in the reference. Use lines and arcs to form one opening, then use Sketch > Circular Pattern around the origin to repeat it evenly. If preferred, create the openings manually with construction rays and equal angular spacing. Preserve the narrow central cross/web and the small gap dimension marked in the drawing.
+
+
+7. If you created only half of the outer boundary, select its sketch entities and choose Sketch > Mirror, then select the vertical construction axis as the mirror line. Add coincident, tangent, horizontal/vertical, concentric, and equal constraints where appropriate. Blue geometry is under-constrained; continue adding dimensions and constraints until the intended shape is stable.
+
+
+8. Use Sketch Dimension (D) to add all readable radius and linear dimensions from the reference, including the R15, R20, R21, 50 mm, 60 mm, and 20 mm callouts where applicable. Check that the six holes and outer lobes are symmetric, the central circles are concentric, and the profile is closed if it will later be extruded. Resolve any red constraint warnings or duplicate dimensions.
+
+
+9. Click Finish Sketch. Rotate the view only if needed to inspect the profile. Save the design with a descriptive name. If a 3D plate is required, select the closed outer profile and use Extrude; otherwise, leave the file as a 2D sketch.
+10. After finishing the sketch, switch to drawing mode and draw the dimensions of the completed shape.
 
  ## OUTPUT
+<img width="1917" height="950" alt="Screenshot 2026-11-30 182401" src="https://github.com/user-attachments/assets/aac62a45-5bf9-41fb-ae20-a1efdfda8cf1" />
+
  
+ <img width="1917" height="948" alt="Screenshot 2026-11-30 183259" src="https://github.com/user-attachments/assets/ea344cb7-a7c1-4f7c-840b-c78d2dab3b3b" />
+
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
